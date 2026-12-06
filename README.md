@@ -53,3 +53,26 @@ The final model used Logistic Regression to estimate win probabilities for posts
 
 ## Data Sources
 Dataset derived from <a href = "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz"/>nflverse</a>
+
+## Implementation Note:
+Upon revisiting this project (12/05/26), I identified an implementation oversight in which standardized features were calculated but not passed into the Logistic Regression model during training. The reported results reflect the original un-scaled model's predictions.
+
+Over the past year, I have learned a lot about machine learning, statistical modeling, and mathematical optimization, and I hope to continue building upon this knowledge as I go forward.
+
+In my upcoming 2026–27 NFL Postseason Prediction project, I hope to incorporate concepts I have learned in my ECE 532 (Matrix Methods in Machine Learning) class and projects through the Sports Analytics Club, through potential improvements, including:
+
+- Proper feature standardization
+
+- Gradient descent and mathematical optimization
+
+- Regularization and dimensionality reduction techniques (PCA)
+
+- Additional evaluation metrics, including Brier Score, Precision, Recall, and F1 Score
+
+- Exploration and comparison of different machine learning models
+
+- Benchmarking my model's predicted win probabilities and predictive performance against established sports analytics organizations (e.g., ESPN, Opta, PFF, and CBS Sports) through web scraping, automated data collection, and comparative statistical analysis
+
+I look forward to applying what I have learned, improving upon my previous work, and continuing to grow as a data scientist.
+
+Stay tuned!
